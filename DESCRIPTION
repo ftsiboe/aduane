@@ -1,0 +1,42 @@
+Package: aduane
+Type: Package
+Title: Food, Fiber, and Fuel Consumption in Ghana
+Version: 0.0.0.9000
+Authors@R:
+    person(given = "Francis",
+           family = "Tsiboe",
+           role = c("aut", "cre"),
+           email = "ftsiboe@hotmail.com",
+           comment = c(ORCID = "0000-0001-5984-1072"))
+Maintainer: Francis Tsiboe <ftsiboe@hotmail.com>
+Description: Data, reproducible code, and analytical tools for studies of
+    household consumption in Ghana, spanning food, fiber, and fuel. Using the
+    Ghana Living Standards Surveys (GLSS1-GLSS7), the package estimates demand
+    systems (QUAIDS and EASI) and applies matching methods to examine how
+    household characteristics and market conditions shape consumption of food
+    (diet and nutrition), fiber (clothing and textiles), and fuel (household
+    energy), including demand, expenditure patterns, and welfare outcomes. It
+    bundles the data pipeline, estimation routines, and manuscript materials
+    for ongoing work on cereal (rice), poultry, and household energy demand.
+License: GPL-3 + file LICENSE
+URL: https://github.com/ftsiboe/aduane
+BugReports: https://github.com/ftsiboe/aduane/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+VignetteBuilder: knitr
+Depends: R (>= 4.1.0)
+Imports:
+    stats,
+    systemfit
+Remotes:
+    JanMarvin/nlsur
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    nlsur,
+    micEcon,
+    foreign
+LazyData: true
+Config/testthat/edition: 3

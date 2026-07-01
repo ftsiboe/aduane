@@ -1,0 +1,19 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+data-raw
+data
+!data-raw/scripts/
+
+# STATA/: track only first-party quaidstools code. The quaids/quaidsce/wquaids
+# families are third-party (StataCorp/SJ, SSC, World Bank) and are NOT
+# redistributable here — keep them local only (see STATA/README.md).
+STATA/mata/
+STATA/help/
+STATA/dlg/
+STATA/ado/*
+!STATA/ado/quaidstools.ado
+!STATA/ado/nlsurquaidstools.ado
+!STATA/ado/quaidstools_tauch.ado
